@@ -1,0 +1,2 @@
+"season","workload_mixture","seed","mean_tracking_error_MW","mean_feasibility_gap_MW","mean_execution_tracking_error_MW","hard_grid_cap_satisfied","final_SOC_MWh","terminal_soc_target_MWh","terminal_soc_error_MWh","simultaneous_charge_discharge_steps","tasks_completed","sla_evaluable_tasks","sla_satisfied_tasks","sla_satisfaction_rate","grid_energy_cost_$"
+"Spring_Typical","mixed","2026","0.35204190657980133","0.25882361752134597","0.09321828905845535","True","6.0","6.0","0.0","0","42","39","19","0.48717948717948717","2954.169189203836"

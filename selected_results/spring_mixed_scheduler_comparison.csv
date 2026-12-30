@@ -1,0 +1,5 @@
+"season","workload_mixture","seed","policy","mean_post_projection_execution_error_MW","mean_backlog","weighted_deadline_violation_score","mean_progress_per_30min","episodes"
+"Spring_Typical","mixed","2026","scoring_ppo","0.0937534740790682","428.9339119504612","48.45","21.5918264435565","1"
+"Spring_Typical","mixed","2026","equal_weight","0.0838532179533021","429.6874663899239","97.75","21.417333699979185","1"
+"Spring_Typical","mixed","2026","sla_priority","0.1034529973305414","430.2591822227064","61.650000000000006","21.321283746209097","1"
+"Spring_Typical","mixed","2026","fifo","0.1481029376743819","440.61357802676366","442.25","21.15614360671409","1"
