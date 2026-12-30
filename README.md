@@ -70,8 +70,6 @@ The energy system coordinates PV generation and battery operation around the sch
 | Mean projected-to-realized execution error | 0.093 MW |
 | Scheduled grid-import caps satisfied | Yes |
 | Terminal battery energy | 6.00 MWh |
-| Completed tasks | 42 |
-| SLA satisfaction among evaluable tasks | 19 / 39 (48.7%) |
 
 ### Scheduling policy comparison
 
